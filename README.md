@@ -149,6 +149,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 - **ShotGlass** - Captures and edits Mac screenshots and videos with automatic zooms, multi-window recording, and 3D MacBook presentation scenes.  
   [Official website](https://shotglass.app/) · [Read more](https://coolmac.app/apps/shotglass)
 
+- **SnapApp** - Native macOS snipping and screenshot annotation tool with free arrows, boxes, text, and highlights, plus optional one-time Lifetime Pro for blur, solid redaction, numbered steps, and offline Apple Vision OCR.  
+  [Official website](https://snapapp.im/) · [Direct Download](https://snapapp.im/download)
+
 ### Security & Privacy
 
 - **FaceGate** - Protects individual Mac applications using on-device facial recognition, Touch ID, or a password before allowing access.  
